@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:53:03.529Z",
+  "generated_at": "2027-01-01T11:54:41.523Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -356,6 +356,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2027-01-01T11:53:02.311Z",
       "last_pushed_at": "2027-01-01T11:53:02.311Z"
+    },
+    "math:33": {
+      "kind": "math",
+      "id": "33",
+      "title": "Expectation and Variance Algebra",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/33",
+      "path": "math/0033-expectation-and-variance-algebra",
+      "first_solved_at": "2027-01-01T11:54:40.747Z",
+      "last_pushed_at": "2027-01-01T11:54:40.747Z"
     }
   }
 }

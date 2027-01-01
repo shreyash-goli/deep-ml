@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:05:55.811Z",
+  "generated_at": "2027-01-01T11:06:30.925Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -81,6 +81,17 @@
       "path": "math/0004-backpropagation-and-the-chain-rule",
       "first_solved_at": "2027-01-01T11:05:54.619Z",
       "last_pushed_at": "2027-01-01T11:05:54.619Z"
+    },
+    "math:7": {
+      "kind": "math",
+      "id": "7",
+      "title": "Vector Operations",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/7",
+      "path": "math/0007-vector-operations",
+      "first_solved_at": "2027-01-01T11:06:29.877Z",
+      "last_pushed_at": "2027-01-01T11:06:29.877Z"
     }
   }
 }

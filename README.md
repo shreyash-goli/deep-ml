@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 1 problems · 0 labs · 39 math · 2 intuition
+**43** solved · 2 problems · 0 labs · 39 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2027-01-01 | [solution](problems/1220-create-and-inspect-a-tensor) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2027-01-01 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
 
 ## Math

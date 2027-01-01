@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:31:12.868Z",
+  "generated_at": "2027-01-01T11:32:47.217Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -290,6 +290,17 @@
       "path": "math/0026-maximum-likelihood-and-map",
       "first_solved_at": "2027-01-01T11:31:12.017Z",
       "last_pushed_at": "2027-01-01T11:31:12.017Z"
+    },
+    "math:27": {
+      "kind": "math",
+      "id": "27",
+      "title": "Statistical Inference",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/27",
+      "path": "math/0027-statistical-inference",
+      "first_solved_at": "2027-01-01T11:32:46.276Z",
+      "last_pushed_at": "2027-01-01T11:32:46.276Z"
     }
   }
 }

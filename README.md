@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**8** solved · 1 problems · 0 labs · 6 math · 1 intuition
+**9** solved · 1 problems · 0 labs · 7 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2027-01-01 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2027-01-01 | [solution](math/0002-multivariate-calculus) |
 | [Neural Network Derivatives](https://www.deep-ml.com/math-problems/3) | medium | 2027-01-01 | [solution](math/0003-neural-network-derivatives) |
+| [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2027-01-01 | [solution](math/0008-vector-norms-and-linear-independence) |
 
 ## Intuition
 

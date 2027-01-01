@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:40:49.992Z",
+  "generated_at": "2027-01-01T11:45:31.016Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -334,6 +334,17 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2027-01-01T11:40:49.176Z",
       "last_pushed_at": "2027-01-01T11:40:49.176Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2027-01-01T11:45:30.112Z",
+      "last_pushed_at": "2027-01-01T11:45:30.112Z"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:07:15.821Z",
+  "generated_at": "2027-01-01T11:07:50.146Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -103,6 +103,17 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2027-01-01T11:07:14.946Z",
       "last_pushed_at": "2027-01-01T11:07:14.946Z"
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2027-01-01T11:07:46.837Z",
+      "last_pushed_at": "2027-01-01T11:07:46.837Z"
     }
   }
 }

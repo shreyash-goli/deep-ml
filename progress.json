@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:32:28.172Z",
+  "generated_at": "2027-01-01T12:36:18.091Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -444,6 +444,17 @@
       "path": "math/0040-logistic-regression-as-maximum-likelihood",
       "first_solved_at": "2027-01-01T12:32:27.051Z",
       "last_pushed_at": "2027-01-01T12:32:27.051Z"
+    },
+    "math:41": {
+      "kind": "math",
+      "id": "41",
+      "title": "The EM Algorithm",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/41",
+      "path": "math/0041-the-em-algorithm",
+      "first_solved_at": "2027-01-01T12:36:16.766Z",
+      "last_pushed_at": "2027-01-01T12:36:16.766Z"
     }
   }
 }

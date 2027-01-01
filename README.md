@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**40** solved · 1 problems · 0 labs · 38 math · 1 intuition
+**41** solved · 1 problems · 0 labs · 39 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -50,6 +50,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2027-01-01 | [solution](math/0013-solving-linear-systems) |
 | [Statistical Inference](https://www.deep-ml.com/math-problems/27) | medium | 2027-01-01 | [solution](math/0027-statistical-inference) |
 | [Taylor Expansions and Local Quadratic Models](https://www.deep-ml.com/math-problems/37) | medium | 2027-01-01 | [solution](math/0037-taylor-expansions-and-local-quadratic-models) |
+| [The EM Algorithm](https://www.deep-ml.com/math-problems/41) | medium | 2027-01-01 | [solution](math/0041-the-em-algorithm) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2027-01-01 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Bayesian Methods](https://www.deep-ml.com/math-problems/28) | hard | 2027-01-01 | [solution](math/0028-bayesian-methods) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2027-01-01 | [solution](math/0016-eigendecomposition-and-svd) |

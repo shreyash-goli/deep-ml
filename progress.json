@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:13:20.545Z",
+  "generated_at": "2027-01-01T11:14:12.542Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -191,6 +191,17 @@
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2027-01-01T11:13:19.340Z",
       "last_pushed_at": "2027-01-01T11:13:19.340Z"
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2027-01-01T11:14:11.631Z",
+      "last_pushed_at": "2027-01-01T11:14:11.631Z"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:08:12.997Z",
+  "generated_at": "2027-01-01T12:11:30.803Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -400,6 +400,17 @@
       "path": "math/0036-multivariate-gaussians",
       "first_solved_at": "2027-01-01T12:08:11.749Z",
       "last_pushed_at": "2027-01-01T12:08:11.749Z"
+    },
+    "math:37": {
+      "kind": "math",
+      "id": "37",
+      "title": "Taylor Expansions and Local Quadratic Models",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/37",
+      "path": "math/0037-taylor-expansions-and-local-quadratic-models",
+      "first_solved_at": "2027-01-01T12:11:30.081Z",
+      "last_pushed_at": "2027-01-01T12:11:30.081Z"
     }
   }
 }

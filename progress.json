@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:19:57.193Z",
+  "generated_at": "2027-01-01T11:22:26.901Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -246,6 +246,17 @@
       "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
       "first_solved_at": "2027-01-01T11:19:56.189Z",
       "last_pushed_at": "2027-01-01T11:19:56.189Z"
+    },
+    "math:23": {
+      "kind": "math",
+      "id": "23",
+      "title": "Law of Large Numbers and Central Limit Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/23",
+      "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
+      "first_solved_at": "2027-01-01T11:22:25.977Z",
+      "last_pushed_at": "2027-01-01T11:22:25.977Z"
     }
   }
 }

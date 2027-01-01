@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:08:23.381Z",
+  "generated_at": "2027-01-01T11:09:08.965Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -125,6 +125,17 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2027-01-01T11:08:22.525Z",
       "last_pushed_at": "2027-01-01T11:08:22.525Z"
+    },
+    "math:11": {
+      "kind": "math",
+      "id": "11",
+      "title": "Determinants and Trace",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/11",
+      "path": "math/0011-determinants-and-trace",
+      "first_solved_at": "2027-01-01T11:09:08.025Z",
+      "last_pushed_at": "2027-01-01T11:09:08.025Z"
     }
   }
 }

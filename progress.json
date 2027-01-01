@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:11:30.803Z",
+  "generated_at": "2027-01-01T12:25:15.735Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -411,6 +411,17 @@
       "path": "math/0037-taylor-expansions-and-local-quadratic-models",
       "first_solved_at": "2027-01-01T12:11:30.081Z",
       "last_pushed_at": "2027-01-01T12:11:30.081Z"
+    },
+    "math:38": {
+      "kind": "math",
+      "id": "38",
+      "title": "Log-Likelihood Gradients",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/38",
+      "path": "math/0038-log-likelihood-gradients",
+      "first_solved_at": "2027-01-01T12:25:14.795Z",
+      "last_pushed_at": "2027-01-01T12:25:14.795Z"
     }
   }
 }

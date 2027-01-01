@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:28:56.736Z",
+  "generated_at": "2027-01-01T12:32:28.172Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -433,6 +433,17 @@
       "path": "math/0039-bias-variance-decomposition",
       "first_solved_at": "2027-01-01T12:28:56.081Z",
       "last_pushed_at": "2027-01-01T12:28:56.081Z"
+    },
+    "math:40": {
+      "kind": "math",
+      "id": "40",
+      "title": "Logistic Regression as Maximum Likelihood",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/40",
+      "path": "math/0040-logistic-regression-as-maximum-likelihood",
+      "first_solved_at": "2027-01-01T12:32:27.051Z",
+      "last_pushed_at": "2027-01-01T12:32:27.051Z"
     }
   }
 }

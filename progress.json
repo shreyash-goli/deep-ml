@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:22:01.674Z",
+  "generated_at": "2027-01-02T05:48:27.281Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -546,6 +546,19 @@
       "last_pushed_at": "2027-01-02T05:22:00.746Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:3036": {
+      "kind": "problem",
+      "id": "3036",
+      "title": "NumPy Basics: Data Types, Overflow and Casting",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3036",
+      "path": "problems/3036-numpy-basics-data-types-overflow-and-casting",
+      "first_solved_at": "2027-01-02T05:48:26.349Z",
+      "last_pushed_at": "2027-01-02T05:48:26.349Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }

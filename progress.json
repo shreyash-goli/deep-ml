@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:12:13.476Z",
+  "generated_at": "2027-01-02T05:22:01.674Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -531,6 +531,19 @@
       "path": "problems/3034-numpy-basics-views-copies-and-in-place-edits",
       "first_solved_at": "2027-01-02T05:12:12.404Z",
       "last_pushed_at": "2027-01-02T05:12:12.404Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:3035": {
+      "kind": "problem",
+      "id": "3035",
+      "title": "NumPy Basics: Elementwise Math Without a Loop",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/3035",
+      "path": "problems/3035-numpy-basics-elementwise-math-without-a-loop",
+      "first_solved_at": "2027-01-02T05:22:00.746Z",
+      "last_pushed_at": "2027-01-02T05:22:00.746Z",
       "language": "python",
       "lines": 19
     }

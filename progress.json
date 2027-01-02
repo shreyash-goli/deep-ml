@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:08:53.715Z",
+  "generated_at": "2027-01-02T05:12:13.476Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -520,6 +520,19 @@
       "last_pushed_at": "2027-01-02T04:08:52.749Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:3034": {
+      "kind": "problem",
+      "id": "3034",
+      "title": "NumPy Basics: Views, Copies and In-Place Edits",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3034",
+      "path": "problems/3034-numpy-basics-views-copies-and-in-place-edits",
+      "first_solved_at": "2027-01-02T05:12:12.404Z",
+      "last_pushed_at": "2027-01-02T05:12:12.404Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }

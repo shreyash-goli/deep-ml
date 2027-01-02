@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**52** solved · 11 problems · 0 labs · 39 math · 2 intuition
+**53** solved · 12 problems · 0 labs · 39 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [NumPy Basics: Elementwise Math Without a Loop](https://www.deep-ml.com/problems/3035) | easy | 2027-01-02 | [solution](problems/3035-numpy-basics-elementwise-math-without-a-loop) |
 | [NumPy Basics: Filter with Boolean Masks](https://www.deep-ml.com/problems/3032) | easy | 2027-01-02 | [solution](problems/3032-numpy-basics-filter-with-boolean-masks) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2027-01-01 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
+| [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2027-01-02 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
 | [Mini-Batch Gradient Descent Step for Linear Regression](https://www.deep-ml.com/problems/803) | medium | 2027-01-02 | [solution](problems/0803-mini-batch-gradient-descent-step-for-linear-regression) |
 | [NumPy Basics: Data Types, Overflow and Casting](https://www.deep-ml.com/problems/3036) | medium | 2027-01-02 | [solution](problems/3036-numpy-basics-data-types-overflow-and-casting) |
 | [NumPy Basics: Pick Values with Integer Arrays](https://www.deep-ml.com/problems/3033) | medium | 2027-01-02 | [solution](problems/3033-numpy-basics-pick-values-with-integer-arrays) |

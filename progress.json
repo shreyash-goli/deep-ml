@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:43:14.034Z",
+  "generated_at": "2027-01-02T01:34:21.681Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -481,6 +481,19 @@
       "last_pushed_at": "2027-01-01T22:43:10.610Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:3027": {
+      "kind": "problem",
+      "id": "3027",
+      "title": "NumPy Basics: Create and Inspect an Array",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3027",
+      "path": "problems/3027-numpy-basics-create-and-inspect-an-array",
+      "first_solved_at": "2027-01-02T01:34:20.510Z",
+      "last_pushed_at": "2027-01-02T01:34:20.510Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }

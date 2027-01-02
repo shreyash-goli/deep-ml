@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:34:21.681Z",
+  "generated_at": "2027-01-02T02:02:04.788Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -494,6 +494,19 @@
       "last_pushed_at": "2027-01-02T01:34:20.510Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:3032": {
+      "kind": "problem",
+      "id": "3032",
+      "title": "NumPy Basics: Filter with Boolean Masks",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3032",
+      "path": "problems/3032-numpy-basics-filter-with-boolean-masks",
+      "first_solved_at": "2027-01-02T02:02:03.569Z",
+      "last_pushed_at": "2027-01-02T02:02:03.569Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 3 problems · 0 labs · 39 math · 2 intuition
+**45** solved · 4 problems · 0 labs · 39 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2027-01-01 | [solution](problems/1220-create-and-inspect-a-tensor) |
 | [NumPy Basics: Create and Inspect an Array](https://www.deep-ml.com/problems/3027) | easy | 2027-01-02 | [solution](problems/3027-numpy-basics-create-and-inspect-an-array) |
+| [NumPy Basics: Filter with Boolean Masks](https://www.deep-ml.com/problems/3032) | easy | 2027-01-02 | [solution](problems/3032-numpy-basics-filter-with-boolean-masks) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2027-01-01 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
 
 ## Math

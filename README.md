@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**49** solved · 8 problems · 0 labs · 39 math · 2 intuition
+**50** solved · 9 problems · 0 labs · 39 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2027-01-01 | [solution](problems/1220-create-and-inspect-a-tensor) |
+| [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2027-01-02 | [solution](problems/0015-linear-regression-using-gradient-descent) |
 | [NumPy Basics: Create and Inspect an Array](https://www.deep-ml.com/problems/3027) | easy | 2027-01-02 | [solution](problems/3027-numpy-basics-create-and-inspect-an-array) |
 | [NumPy Basics: Elementwise Math Without a Loop](https://www.deep-ml.com/problems/3035) | easy | 2027-01-02 | [solution](problems/3035-numpy-basics-elementwise-math-without-a-loop) |
 | [NumPy Basics: Filter with Boolean Masks](https://www.deep-ml.com/problems/3032) | easy | 2027-01-02 | [solution](problems/3032-numpy-basics-filter-with-boolean-masks) |

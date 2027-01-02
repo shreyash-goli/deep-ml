@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:02:04.788Z",
+  "generated_at": "2027-01-02T04:08:53.715Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -507,6 +507,19 @@
       "last_pushed_at": "2027-01-02T02:02:03.569Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:3033": {
+      "kind": "problem",
+      "id": "3033",
+      "title": "NumPy Basics: Pick Values with Integer Arrays",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/3033",
+      "path": "problems/3033-numpy-basics-pick-values-with-integer-arrays",
+      "first_solved_at": "2027-01-02T04:08:52.749Z",
+      "last_pushed_at": "2027-01-02T04:08:52.749Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
